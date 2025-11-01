@@ -1,0 +1,15 @@
+
+.chat-app {
+  padding: 20px;
+  border-radius: 8px;
+}
+
+
+input,
+textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+  margin-bottom: 10px;
+}

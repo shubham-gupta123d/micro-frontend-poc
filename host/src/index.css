@@ -1,0 +1,46 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: Arial, sans-serif;
+}
+
+.app {
+  padding: 20px;
+  min-height: 100vh;
+}
+.header {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+nav {
+  margin-bottom: 20px;
+}
+nav a {
+  margin: 0 10px;
+  color: #007bff;
+  text-decoration: none;
+}
+.btn {
+  background: #007bff;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  margin-left: 10px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.app.light {
+  background: #fff;
+  color: #000;
+}
+.app.dark {
+  background: #111;
+  color: #fff;
+}
+.app.dark .btn {
+  background: #444;
+}
